@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "job-haunt",
+  "name": "job-hunt",
   "compatibility_date": "2026-12-15",
   "assets": {
     "directory": "./dist",
